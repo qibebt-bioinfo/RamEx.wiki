@@ -1,5 +1,5 @@
 * [Home](Home)
 * [Installation](Installation)
-* [Raw data formats](Raw_data_formats)
-* [Getting Started](Getting_Started)
-* [Frequently asked questions](Frequently_asked_questions)
+* [Raw data formats](Raw data formats)
+* [Getting Started](Getting Started)
+* [Frequently asked questions](Frequently asked questions)
